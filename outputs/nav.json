@@ -1,0 +1,58 @@
+{
+  "valuation_date": "2026-12-30",
+  "securities_value_base": "45999692.75",
+  "cash_base": "3418000.00",
+  "income_receivable_base": "34998.58",
+  "total_assets_base": "49452691.33",
+  "accrued_fees_base": "965.31",
+  "accrued_expenses_base": "41250",
+  "payables_base": "355350.00",
+  "total_liabilities_base": "397565.31",
+  "nav_base": "49055126.02",
+  "class_results": [
+    {
+      "share_class": "A",
+      "currency": "EUR",
+      "hedged": false,
+      "allocation_weight_pct": 57.32,
+      "management_fee_bps": 75,
+      "daily_fee_accrual_base": "577.77",
+      "class_nav_base_eur": "28117732.09",
+      "class_nav_class_ccy": "28117732.09",
+      "shares_outstanding": "285000",
+      "nav_per_share": "98.6587"
+    },
+    {
+      "share_class": "B",
+      "currency": "USD",
+      "hedged": false,
+      "allocation_weight_pct": 29.97,
+      "management_fee_bps": 75,
+      "daily_fee_accrual_base": "302.15",
+      "class_nav_base_eur": "14704094.00",
+      "class_nav_class_ccy": "15982710.87",
+      "shares_outstanding": "148500",
+      "nav_per_share": "107.6277"
+    },
+    {
+      "share_class": "C",
+      "currency": "GBP",
+      "hedged": true,
+      "allocation_weight_pct": 12.71,
+      "management_fee_bps": 50,
+      "daily_fee_accrual_base": "85.39",
+      "class_nav_base_eur": "6233299.93",
+      "class_nav_class_ccy": "5327606.78",
+      "shares_outstanding": "52300",
+      "nav_per_share": "101.8663"
+    }
+  ],
+  "net_flow_base": "440000.00",
+  "swing_applied": false,
+  "swing_factor_bps": 0,
+  "notes": [
+    "No swing: net flow EUR 440,000.00 within 1.00% of NAV threshold.",
+    "Trade-date accounting: unsettled purchases recognised as positions with a corresponding cash payable until settlement.",
+    "Dividend income accrued as receivable from ex-date."
+  ]
+}
